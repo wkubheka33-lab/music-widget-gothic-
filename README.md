@@ -29,8 +29,8 @@ Instead of the Spotify Web API (which now requires Premium for developer apps), 
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/wkubheka33-lab/music-widget-gothic-.git
+cd music-widget-gothic-
 pip install -r requirements.txt
 ```
 
